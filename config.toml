@@ -1,0 +1,22 @@
+[theme]
+base = "light"
+primaryColor = "#138A5B"
+backgroundColor = "#F7FAF8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#26352F"
+linkColor = "#138A5B"
+borderColor = "#DCE7E1"
+orangeColor = "#B4690E"
+greenColor = "#138A5B"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+baseRadius = "0.8rem"
+buttonRadius = "0.55rem"
+showWidgetBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "2.5rem"
+headingFontSizes = ["2rem", "1.55rem", "1.25rem", "1.05rem", "0.95rem", "0.85rem"]
+headingFontWeights = [700, 700, 600, 600, 600, 500]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 700
+chartCategoricalColors = ["#138A5B", "#F4A340", "#123B2D", "#4C9B7A", "#8FC7AC", "#C9A227", "#26352F"]
